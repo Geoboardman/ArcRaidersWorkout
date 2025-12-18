@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Arc Raiders Workout</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- JS -->
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="top-row">
+        <div>
+            <h1>Arc Raiders Workout</h1>
+            <div class="subtitle">Event-driven sets while you play</div>
+        </div>
+        <div>
+            <div class="nav-tabs">
+                <button class="nav-tab active" id="tabWorkout">Workout</button>
+                <button class="nav-tab" id="tabEditor">Edit Workouts</button>
+            </div>
+            <div class="session-btns">
+                <button class="session-btn" id="resetSessionBtn">Reset Session</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Workout View -->
+    <div id="workoutView">
+        <div class="grid" id="eventsGrid"></div>
+
+        <div class="summary" id="summary">
+            <h3>Session Summary</h3>
+            <div class="summary-grid" id="summaryGrid"></div>
+        </div>
+    </div>
+
+    <!-- Editor View -->
+    <div id="editorView" style="display:none;">
+        <div class="hint">
+            Edit exercise names and reps, add/remove exercises, or create your own event triggers.
+            Changes are saved automatically and affect the workout view.
+        </div>
+        <div id="editorSections"></div>
+        <div class="editor-actions">
+            <button class="editor-add-event-btn" id="addEventBtn">+ Add New Event</button>
+            <div class="editor-actions-right">
+                <button id="restoreDefaultsBtn">Restore Default Workouts</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

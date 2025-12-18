@@ -1,0 +1,271 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #050816;
+    color: #f5f5f5;
+    margin: 0;
+    padding: 1rem;
+}
+h1 {
+    margin: 0;
+    font-size: 1.6rem;
+}
+.subtitle {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+.nav-tabs {
+    display: inline-flex;
+    border-radius: 999px;
+    background: #020617;
+    padding: 0.15rem;
+    border: 1px solid #1f2937;
+}
+.nav-tab {
+    border-radius: 999px;
+    padding: 0.25rem 0.8rem;
+    font-size: 0.8rem;
+    border: none;
+    background: transparent;
+    color: #9ca3af;
+    cursor: pointer;
+}
+.nav-tab.active {
+    background: #111827;
+    color: #e5e7eb;
+    font-weight: 600;
+}
+.session-btns {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.3rem;
+    justify-content: flex-end;
+}
+.session-btn {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid #4b5563;
+    background: #020617;
+    color: #e5e7eb;
+    cursor: pointer;
+}
+.session-btn:active, .nav-tab:active {
+    transform: scale(0.97);
+}
+
+/* Workout grid/cards */
+.grid {
+    display: grid;
+    gap: 1rem;
+}
+@media (min-width: 800px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.card {
+    background: #111827;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+    border: 1px solid #1f2937;
+}
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+.label-pill {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    background: #1f2937;
+    color: #9ca3af;
+    margin-bottom: 0.4rem;
+}
+.exercise-name {
+    font-size: 1rem;
+    margin: 0.3rem 0;
+}
+.reps {
+    font-size: 0.9rem;
+    color: #9ca3af;
+    margin-bottom: 0.6rem;
+}
+.buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.6rem;
+}
+button {
+    font-family: inherit;
+}
+button.complete {
+    flex: 1;
+    border-radius: 999px;
+    border: none;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    background: #22c55e;
+    color: #022c22;
+    font-weight: 600;
+}
+button.skip {
+    flex: 1;
+    border-radius: 999px;
+    border: none;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    background: #374151;
+    color: #e5e7eb;
+}
+button:active {
+    transform: scale(0.97);
+}
+.stats {
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+.stats span {
+    display: inline-block;
+    margin-right: 0.5rem;
+}
+
+/* Summary */
+.summary {
+    margin-top: 1.25rem;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    background: #0b1120;
+    border: 1px solid #1f2937;
+    font-size: 0.85rem;
+}
+.summary h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.5rem;
+}
+.summary-item {
+    background: #020617;
+    border-radius: 0.5rem;
+    padding: 0.4rem 0.5rem;
+}
+.summary-item-title {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+.summary-item-value {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* Editor view */
+#editorView {
+    margin-top: 0.75rem;
+}
+.editor-section {
+    background: #0b1120;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    border: 1px solid #1f2937;
+}
+.editor-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+.editor-section-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+.editor-event-meta {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+.editor-remove-event-btn {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid #4b5563;
+    background: #111827;
+    color: #e5e7eb;
+    cursor: pointer;
+}
+.editor-exercise-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+.editor-exercise-row input {
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid #4b5563;
+    background: #020617;
+    color: #e5e7eb;
+    padding: 0.25rem 0.4rem;
+    font-size: 0.8rem;
+}
+.editor-exercise-row button {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid #4b5563;
+    background: #111827;
+    color: #e5e7eb;
+    cursor: pointer;
+}
+.editor-actions {
+    margin-top: 0.5rem;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.editor-actions-right {
+    display: flex;
+    gap: 0.5rem;
+}
+.editor-actions button,
+.editor-add-event-btn {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid #4b5563;
+    background: #111827;
+    color: #e5e7eb;
+    cursor: pointer;
+}
+.editor-add-btn {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid #4b5563;
+    background: #020617;
+    color: #e5e7eb;
+    cursor: pointer;
+    margin-top: 0.25rem;
+}
+.hint {
+    font-size: 0.75rem;
+    color: #9ca3af;
+    margin-bottom: 0.5rem;
+}
